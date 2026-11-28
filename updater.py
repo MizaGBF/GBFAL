@@ -3391,13 +3391,18 @@ class Updater():
     ### Event Thumbnail #################################################################################################################
 
     async def update_all_event_thumbnail(self : Updater) -> None:
-        # might need a revamp later as GBF is running out of space
+        # 70000 range: Normal events
         ts : TaskStatus = TaskStatus(2000, 50)
         for i in range(20):
-            self.tasks.add(self.update_event_thumbnail, parameters=(7001, ts)) # 70000 range
-        ts = TaskStatus(1000, 50)
+            self.tasks.add(self.update_event_thumbnail, parameters=(7001, ts))
+        # 90000 range: Special events
+        ts = TaskStatus(800, 50)
         for i in range(20):
-            self.tasks.add(self.update_event_thumbnail, parameters=(9001, ts)) # 90000 range
+            self.tasks.add(self.update_event_thumbnail, parameters=(9001, ts))
+        # Temp fix: Cygames seem to be running out of ID and moved newer events to 98XXX
+        ts = TaskStatus(200, 50)
+        for i in range(20):
+            self.tasks.add(self.update_event_thumbnail, parameters=(9801, ts)) # 98000 range
 
     async def update_event_thumbnail(self : Updater, start : int, ts : TaskStatus) -> None:
         eventthumb = self.data['eventthumb'] # reference
