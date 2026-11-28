@@ -2082,6 +2082,13 @@
 ],
 "sidestory_id":null
 },
+"98040":{
+"name":"A Farewell to Idolatry",
+"event_ids":[
+"261128"
+],
+"sidestory_id":null
+},
 "class_event":{
 "name":"Class Mastery",
 "event_ids":[

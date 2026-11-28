@@ -460,6 +460,10 @@
         "3990102000": {
             "comment": "Dragons",
             "main": ["_spear","_up_spear"]
+        },
+        "3994680000": {
+            "comment": "Malformed group",
+            "base": ["_four"]
         }
     },
     
@@ -511,6 +515,13 @@
             "c24" : "_retold_cp024",
             "c25" : "_retold_cp025",
             "c26" : "_retold_cp026",
+            "c27" : "_retold_cp027",
+            "c28" : "_retold_cp028",
+            "c29" : "_retold_cp029",
+            "c30" : "_retold_cp030",
+            "c31" : "_retold_cp031",
+            "c32" : "_retold_cp032",
+            "c33" : "_retold_cp033",
             
             "191" : "_cped"
         },
