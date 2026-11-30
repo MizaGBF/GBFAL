@@ -9,10 +9,17 @@
             "icon":"../GBFML/assets/webp/icon/characters.webp",
             "childs":[
                 {
+                    "name":"Year 2027 (? ? ?)",
+                    "icon":"../GBFML/assets/webp/icon/year_2014.webp",
+                    "target":"characters",
+                    "arg1":[0, -1, 0, -1, 699, 999],
+                    "reverse":1
+                },
+                {
                     "name":"Year 2026 (Horse)",
                     "icon":"../GBFML/assets/webp/icon/year_2026_(horse).webp",
                     "target":"characters",
-                    "arg1":[0, -1, 0, -1, 635, 999],
+                    "arg1":[0, -1, 0, -1, 635, 699],
                     "reverse":1
                 },
                 {
@@ -94,7 +101,7 @@
                 },
                 {
                     "name":"Year 2014",
-                    "icon":"../GBFML/assets/webp/icon/year_2015_(sheep).webp",
+                    "icon":"../GBFML/assets/webp/icon/year_2014.webp",
                     "target":"characters",
                     "arg1":[0, 30, 0, 51, 0, 30],
                     "reverse":1
@@ -904,6 +911,16 @@
                     ]
                 },
                 {
+                    "name": "Year 2027 (? ? ?)",
+                    "icon": "../GBFML/assets/webp/icon/year_2014.webp",
+                    "target": "npcs",
+                    "arg1": "99",
+                    "arg2": [
+                        4900,
+                        9999
+                    ]
+                },
+                {
                     "name": "Year 2026 (Horse)",
                     "icon": "../GBFML/assets/webp/icon/year_2026_(horse).webp",
                     "childs": [
@@ -922,7 +939,7 @@
                             "arg1": "99",
                             "arg2": [
                                 4491,
-                                9999
+                                4900
                             ]
                         }
                     ]
