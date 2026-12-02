@@ -1472,6 +1472,13 @@
                     "reverse": 1
                 },
                 {
+                    "name": "Year 2027 (? ? ?)",
+                    "icon": "../GBFML/assets/webp/icon/year_2014.webp",
+                    "target": "events",
+                    "arg1": "27",
+                    "reverse": 1
+                },
+                {
                     "name": "Year 2025 (Snake)",
                     "icon": "../GBFML/assets/webp/icon/year_2025_(snake).webp",
                     "target": "events",
