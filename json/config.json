@@ -1465,17 +1465,17 @@
                     "text": "No particular order"
                 },
                 {
-                    "name": "Year 2026 (Horse)",
-                    "icon": "../GBFML/assets/webp/icon/year_2026_(horse).webp",
-                    "target": "events",
-                    "arg1": "26",
-                    "reverse": 1
-                },
-                {
                     "name": "Year 2027 (? ? ?)",
                     "icon": "../GBFML/assets/webp/icon/year_2014.webp",
                     "target": "events",
                     "arg1": "27",
+                    "reverse": 1
+                },
+                {
+                    "name": "Year 2026 (Horse)",
+                    "icon": "../GBFML/assets/webp/icon/year_2026_(horse).webp",
+                    "target": "events",
+                    "arg1": "26",
                     "reverse": 1
                 },
                 {
