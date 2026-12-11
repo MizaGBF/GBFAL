@@ -541,6 +541,6 @@
     ]
   },
   "stat":"20,770 indexed elements, for ~721.8K files",
-  "issues":[],
+  "issues":["Due to the game maintenance, expect loading issues on non-existent assets"],
   "help":false
 }
