@@ -41,21 +41,22 @@ function init() // entry point, called by body onload
 	open_tab('index'); // set to this tab by default
 	
 	// get json
-	Promise.all([
-		fetchJSON("json/config.json?" + timestamp),
-		fetchJSON("json/changelog.json?" + timestamp)
-	]).then((values) => {
-		let config = values[0];
-		let changelog = values[1];
-		if(config == null) // GBFAL is broken
+	load(
 		{
-			crash();
-		}
-		else
-		{
-			load(config, changelog);
-		}
-	});
+			"help_form": "",
+			"dummy_scene": [],
+			"no_speech_bubble_filter": [],
+			"allow_id_input":true,
+			"index":[]
+		},
+		{"timestamp":1797336000000,"new":{},"stat":"","issues":["The Asset Lookup is disabled until the CDN are back online"],help:false}
+	);
+	document.getElementById("filter").style.display = "none";
+	document.getElementById("tab-index").style.display = "none";
+	document.getElementById("tab-new").style.display = "none";
+	document.getElementById("tab-history").style.display = "none";
+	document.getElementById("tab-bookmark").style.display = "none";
+	document.getElementById("tab-jukebox").style.display = "none";
 }
 
 function load(config, changelog)
@@ -99,11 +100,11 @@ function load(config, changelog)
 			start(config, changelog);
 		}
 	});
-	fetchJSON("../GBFML/json/jukebox.json").then((value) => {
+	/*fetchJSON("../GBFML/json/jukebox.json").then((value) => {
 		let node = document.getElementById("jukebox");
 		jukebox = new AudioJukeboxPlayer(node, value);
 		document.getElementById("tab-jukebox").style.display = "";
-	});
+	});*/
 }
 
 function start(config, changelog)
@@ -171,6 +172,7 @@ window.addEventListener("popstate", (event) => {
 
 function lookup(id, allow_open=true) // check element validity and either load it or return search results
 {
+	return;
 	try
 	{
 		let type = gbf.lookup_string_to_element(id);
