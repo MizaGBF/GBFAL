@@ -1182,7 +1182,7 @@ class Updater():
         for i in range(3):
             self.tasks.add(self.search_generic, parameters=(ts, "title", "{}", 1, [IMG_SP + "top/bg/bg_%d.jpg"]))
         # stamps
-        ts = TaskStatus(1000, 5)
+        ts = TaskStatus(1000, 10)
         for i in range(3):
             self.tasks.add(self.search_generic, parameters=(ts, "stamp", "{}", 1, [IMG_SP + "assets/stamp/full/stamp%d.png"]))
         # sky compass title
