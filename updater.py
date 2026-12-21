@@ -36,7 +36,7 @@ def __new_print__(*args, **kwargs):
 builtins.print = __new_print__
 
 ### Constant variables
-VERSION = "4.4"
+VERSION = "4.5"
 CONCURRENT_TASKS = 100
 MAX_REQUEST = 90
 BASE_USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
@@ -1301,7 +1301,7 @@ class Updater():
                 for s in (b"_1", b"_2", b"_3", b"_4", b"_5", b""):
                     url.target = base_path % (i, s)
                     res, headers = await self.head(url)
-                    if res and self.get_content_length(headers) >= 200:
+                    if res and self.get_content_length(headers) >= 1000:
                         ts.good()
                         found = True
                         skills[fi] = [[str(i) + s.decode("ascii")]]
@@ -1351,7 +1351,8 @@ class Updater():
                 url.target = base_path % (i, s)
                 res, headers = await self.head(url)
                 # make sure the file size is right, some buff icons are empty transparent files
-                if res and self.get_content_length(headers) >= 200:
+                if res and self.get_content_length(headers) >= 1000:
+                    print(url, self.get_content_length(headers))
                     buffs[fi] = [str(i), [s.decode("ascii")]]
                     found = True
                     break
@@ -1396,7 +1397,7 @@ class Updater():
                 # default
                 url.target = path % b""
                 res, headers = await self.head(url)
-                if res and self.get_content_length(headers) >= 200:
+                if res and self.get_content_length(headers) >= 1000:
                     known.add("")
             case 1:
                 # _1, _2...
@@ -1407,7 +1408,7 @@ class Updater():
                     else:
                         url.target = path % suffix.encode("ascii")
                         res, headers = await self.head(url)
-                        if res and self.get_content_length(headers) >= 200:
+                        if res and self.get_content_length(headers) >= 1000:
                             known.add(suffix)
                             err = 0
                         else:
@@ -1422,7 +1423,7 @@ class Updater():
                     else:
                         url.target = path % suffix.encode("ascii")
                         res, headers = await self.head(url)
-                        if res and self.get_content_length(headers) >= 200:
+                        if res and self.get_content_length(headers) >= 1000:
                             known.add(suffix)
                             err = 0
                         else:
@@ -1442,7 +1443,7 @@ class Updater():
                         else:
                             url.target = path % suffix.encode("ascii")
                             res, headers = await self.head(url)
-                            if res and self.get_content_length(headers) >= 200:
+                            if res and self.get_content_length(headers) >= 1000:
                                 known.add(suffix)
                                 err = 0
                             else:
@@ -1460,7 +1461,7 @@ class Updater():
                         else:
                             url.target = path % suffix.encode("ascii")
                             res, headers = await self.head(url)
-                            if res and self.get_content_length(headers) >= 200:
+                            if res and self.get_content_length(headers) >= 1000:
                                 known.add(suffix)
                                 err = 0
                             else:
@@ -1474,7 +1475,7 @@ class Updater():
                 if suffix not in known:
                     url.target = path % suffix.encode("ascii")
                     res, headers = await self.head(url)
-                    if res and self.get_content_length(headers) >= 200:
+                    if res and self.get_content_length(headers) >= 1000:
                         known.add(suffix)
             case 5:
                 baselimit : int = 24 if element_id in ("6579","6967") else 10
@@ -1490,7 +1491,7 @@ class Updater():
                         else:
                             url.target = path % suffix.encode("ascii")
                             res, headers = await self.head(url)
-                            if res and self.get_content_length(headers) >= 200:
+                            if res and self.get_content_length(headers) >= 1000:
                                 known.add(suffix)
                                 err = 0
                             else:
@@ -1510,7 +1511,7 @@ class Updater():
                         else:
                             url.target = path % suffix.encode("ascii")
                             res, headers = await self.head(url)
-                            if res and self.get_content_length(headers) >= 200:
+                            if res and self.get_content_length(headers) >= 1000:
                                 known.add(suffix)
                                 err = 0
                             else:
