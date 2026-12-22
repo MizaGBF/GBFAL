@@ -1473,6 +1473,7 @@ function add_image(node, id, file, asset, path, skycompass=false)
 	let img = add_to(ref, "img", {
 		cls:["loading", ((asset.small ?? false) ? "asset-small" : "asset")]
 	});
+	img.referrerPolicy = "no-referrer";
 	// set path
 	if(skycompass)
 	{

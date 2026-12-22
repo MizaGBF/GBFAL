@@ -260,7 +260,8 @@ function add_image_spark(node, data, gbtype) // add an image to the selector
 	img.gbtype = gbtype;
 	img.classList.add("loading");
 	img.classList.add("spark-image");
-	img.setAttribute('loading', 'lazy');
+	img.referrerPolicy = "no-referrer";
+	img.loading = "lazy";
 	if(data.onerr == null)
 	{
 		img.onerror = default_onerror;

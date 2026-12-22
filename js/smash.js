@@ -122,6 +122,7 @@ function init_smash() // entry point, called by body onload
 				}
 			});
 			img.src = url;
+			img.referrerPolicy = "no-referrer";
 			img.onload = function()
 			{
 				this.classList.toggle("loading", false);
