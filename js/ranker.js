@@ -547,7 +547,7 @@ function game_ask(id1, id2)
 	ui_elements.chara2 = add_to(ui_elements.chara2_parent, "img", {
 		cls:["loading", "vs-asset"]
 	});
-	ui_elements.chara1.referrerPolicy = "no-referrer";
+	ui_elements.chara2.referrerPolicy = "no-referrer";
 	// set
 	ui_elements.chara1.src = data1.path.replace("GBF/", gbf.endpoint()).replace("npc/m/", "npc/f/");
 	ui_elements.chara1.onerror = data1.onerr;
