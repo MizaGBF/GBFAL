@@ -353,7 +353,7 @@ class TaskManager():
                     # execute
                     await task.awaitable(*task.parameters)
                 except Exception as e:
-                    print(f"The following exception occurred for {self.format_task_info(task.awaitable, task.parameters)}")
+                    print(f"The following exception occured for {self.format_task_info(task.awaitable, task.parameters)}")
                     print("".join(traceback.format_exception(type(e), e, e.__traceback__)))
                 finally:
                     self.finished += 1
@@ -652,7 +652,7 @@ class Updater():
             if input("Continue anyway? (type 'y' to continue):").lower() != 'y':
                 os._exit(0)
         except Exception as e:
-            print("The following error occurred while loading data.json:")
+            print("The following error occured while loading data.json:")
             print("".join(traceback.format_exception(type(e), e, e.__traceback__)))
             print(e)
             os._exit(0)
@@ -877,7 +877,7 @@ class Updater():
                 except httpcore2.RemoteProtocolError:
                     await asyncio.sleep(0.2)
                 except Exception as e:
-                    print(f"The following exception occurred in get_httpcore():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
+                    print(f"The following exception occured in get_httpcore():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
                     return None
 
     async def get_http2(self : Updater, url : str|bytes|httpcore2.URL) -> tuple[bool, list]:
@@ -896,7 +896,7 @@ class Updater():
                 else:
                     return response.body
             except Exception as e:
-                print(f"The following exception occurred in get_http2():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
+                print(f"The following exception occured in get_http2():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
                 return None
 
     # Same as GET but for gbf.wiki
@@ -936,7 +936,7 @@ class Updater():
                 except httpcore2.RemoteProtocolError:
                     await asyncio.sleep(0.2)
                 except Exception as e:
-                    print(f"The following exception occurred in head_httpcore():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
+                    print(f"The following exception occured in head_httpcore():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
                     return (False, [])
 
     async def head_http2(self : Updater, url : str|bytes|httpcore2.URL) -> tuple[bool, list]:
@@ -954,7 +954,7 @@ class Updater():
                     [(b'content-length', response.body)]
                 )
             except Exception as e:
-                print(f"The following exception occurred in head_http2():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
+                print(f"The following exception occured in head_http2():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
                 return (False, [])
 
     # Extract json data from a GBF animation manifest file
@@ -3524,7 +3524,7 @@ class Updater():
                 print("Event lookup has been updated")
         except Exception as e:
             print(e)
-            print("An unexpected error occurred while processing json/manual_event.json")
+            print("An unexpected error occured while processing json/manual_event.json")
 
     ### Story #################################################################################################################
 
@@ -3540,7 +3540,7 @@ class Updater():
             try:
                 limit = MSQ_LAST_CHAPTER[arc]
             except:
-                print("An error occurred while reading the Chapter count")
+                print("An error occured while reading the Chapter count")
                 return
         existing : dict[str, list[str]]
         ts : TaskStatus
@@ -4162,7 +4162,7 @@ class Updater():
                 except:
                     pass
         except Exception as e:
-            print("An error occurred while updating the lookup table with json/manual_lookup.json")
+            print("An error occured while updating the lookup table with json/manual_lookup.json")
             print("".join(traceback.format_exception(type(e), e, e.__traceback__)))
         # Wiki stuff
         premium_lookup = {}
@@ -4507,7 +4507,7 @@ class Updater():
             if count > 0:
                 print("Updated", count, "buff(s)")
         except Exception as e:
-            print("An error occurred while comparing with gbf.wiki buff list")
+            print("An error occured while comparing with gbf.wiki buff list")
             print("".join(traceback.format_exception(type(e), e, e.__traceback__)))
 
     # Called by maintenancenpcthumbnail, maintenance or raise_flag
@@ -4787,7 +4787,7 @@ class Updater():
                             file_estimation += 2
             self.stat_string = "{:,} indexed elements, for ~{:.1f}K files".format(entity_count, file_estimation / 1000).replace(".0K", "K")
         except Exception as e:
-            print("An unexpected error occurred, can't update stats")
+            print("An unexpected error occured, can't update stats")
             print("".join(traceback.format_exception(type(e), e, e.__traceback__)))
 
     # load resume file
@@ -5285,7 +5285,7 @@ class Updater():
                 parser.print_help()
                 return
             if not await self.tasks.start() and exit_on_fail:
-                print("An error occurred, exiting to not compromise the data")
+                print("An error occured, exiting to not compromise the data")
                 return
             # clean up
             if self.use_resume:

@@ -1494,7 +1494,7 @@ function result_start_draw()
 		result_compute();
 		result_display();
 	}).catch((err) => {
-		console.error("An error occurred while loading images:", err);
+		console.error("An error occured while loading images:", err);
 		push_popup("A critical error occured");
 		result_clean();
 		canvas_state = CanvasState.ERROR;
