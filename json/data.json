@@ -1800,7 +1800,9 @@
 "3840671000":[["npc_3840671000_01.png"],["phit_3840671000.png"],["nsp_3840671000_01_s2_a.png","nsp_3840671000_01_s2_b.png","nsp_3840671000_01_s2_c.png"],[],[],["3840671000_01"]],
 "3840675000":[["npc_3840675000_01_a.png","npc_3840675000_01_b.png","npc_3840675000_02_a.png","npc_3840675000_02_b.png"],["phit_3840675000.png","phit_3840675000_2.png","phit_3840675000_3.png"],["nsp_3840675000_01_s2_a.png","nsp_3840675000_01_s2_b.png","nsp_3840675000_01_s2_c.png","nsp_3840675000_02_s2_a.png","nsp_3840675000_02_s2_b.png","nsp_3840675000_02_s2_c.png"],[],[],["3840675000_01"]],
 "3840678000":[["npc_3840678000_01_a.png","npc_3840678000_01_b.png"],["phit_3840678000.png","phit_3840678000_2.png","phit_3840678000_3.png"],["nsp_3840678000_01_s2_a.png","nsp_3840678000_01_s2_b.png","nsp_3840678000_01_s2_c.png"],[],[],["3840678000_01"]],
-"3840683000":[[],[],[],["ab_all_3840683000_01.png"],[],["3840683000_01"]]
+"3840683000":[[],[],[],["ab_all_3840683000_01.png"],[],["3840683000_01"]],
+"3840691000":[["npc_3840691000_02_a.png","npc_3840691000_02_b.png","npc_3840691000_02_c.png"],[],["nsp_3840691000_02_s2_a.png","nsp_3840691000_02_s2_b.png","nsp_3840691000_02_s2_c.png"],[],[],["3840691000_01"]],
+"3840694000":[["npc_3840694000_01_a.png","npc_3840694000_01_b.png"],["phit_3840694000.png","phit_3840694000_2.png","phit_3840694000_3.png"],["nsp_3840694000_01_s2_a.png","nsp_3840694000_01_s2_b.png","nsp_3840694000_01_s2_c.png"],["ab_all_3840694000_01.png"],[],["3840694000_01"]]
 },
 "summons":
 {
@@ -2287,7 +2289,8 @@
 "2040462000":[["2040462000"],["summon_2040462000_01_attack_a.png","summon_2040462000_01_attack_b.png","summon_2040462000_01_attack_c.png"],["summon_2040462000_01_damage.png"],[]],
 "2040463000":[["2040463000"],["summon_2040463000_01_attack_a.png","summon_2040463000_01_attack_b.png","summon_2040463000_01_attack_c.png"],["summon_2040463000_01_damage.png"],[]],
 "2040464000":[["2040464000"],["summon_2040464000_01_attack_a.png","summon_2040464000_01_attack_b.png","summon_2040464000_01_attack_c.png"],["summon_2040464000_01_damage.png"],[]],
-"2040466000":[["2040466000"],["summon_2040466000_01_attack_a.png","summon_2040466000_01_attack_b.png","summon_2040466000_01_attack_c.png"],["summon_2040466000_01_damage_a.png","summon_2040466000_01_damage_b.png"],[]]
+"2040466000":[["2040466000"],["summon_2040466000_01_attack_a.png","summon_2040466000_01_attack_b.png","summon_2040466000_01_attack_c.png"],["summon_2040466000_01_damage_a.png","summon_2040466000_01_damage_b.png"],[]],
+"2040465000":[["2040465000"],["summon_2040465000_01_attack_a.png","summon_2040465000_01_attack_b.png","summon_2040465000_01_attack_c.png"],["summon_2040465000_01_damage.png"],[]]
 },
 "weapons":
 {
@@ -5375,7 +5378,8 @@
 "1040818900":[["1040818900"],["phit_1040818900.png"],["sp_1040818900_0_s2.png","sp_1040818900_1_s2.png"]],
 "1040919200":[["1040919200"],["phit_1040919200.png"],["sp_1040919200_0_s2.png","sp_1040919200_1_s2.png"]],
 "1040221900":[["1040221900"],["phit_1040221900.png"],["sp_1040221900_0_s2.png","sp_1040221900_1_s2.png"]],
-"1040622900":[["1040622900"],["phit_1040622900.png"],["sp_1040622900_0_s2.png","sp_1040622900_1_s2.png"]]
+"1040622900":[["1040622900"],["phit_1040622900.png"],["sp_1040622900_0_s2.png","sp_1040622900_1_s2.png"]],
+"1040222000":[["1040222000"],["phit_1040222000.png"],["sp_1040222000_0_s2.png","sp_1040222000_1_s2.png"]]
 },
 "shields":
 {
@@ -8405,7 +8409,10 @@
 "4200592":[["4200592"],["enemy_4200592_a.png","enemy_4200592_b.png"],[],["ehit_4200592.png"],[],[]],
 "4200593":[["4200593"],["enemy_4200593_a.png","enemy_4200593_b.png"],["raid_appear_4200593.png"],["ehit_4200593.png"],[],[]],
 "4200613":[["4200613"],["enemy_4200613_a.png","enemy_4200613_b.png"],[],["ehit_4200613.png"],[],[]],
-"9103643":[["9103643"],["enemy_9103643.png"],[],[],[],[]]
+"9103643":[["9103643"],["enemy_9103643.png"],[],[],[],[]],
+"9103671":[["9103671"],["enemy_9103671.png"],["raid_appear_9103671.png"],["ehit_9103671.png"],[],["esp_9103671_02_all.png"]],
+"9103683":[["9103683"],["enemy_9103683_a.png","enemy_9103683_b.png","enemy_9103683_c.png"],["raid_appear_9103683.png"],[],[],[]],
+"9103693":[["9103693"],["enemy_9103693_a.png","enemy_9103693_b.png","enemy_9103693_c.png"],[],[],[],[]]
 },
 "skins":
 {
@@ -9047,7 +9054,7 @@
 "3990129000":[false,["","_a","_shadow","_speed","_up","_up_speed","_vanish1","_vanish2"],[]],
 "3990135000":[false,["","_a","_a_blood","_a_down","_b","_b_blood","_b_two","_b_up","_b_up_speed","_c","_laugh","_laugh2","_laugh2_up","_laugh_up","_left","_right","_sad","_sad_up","_sad_up_speed","_shadow","_shadow2","_small_down","_speed","_speed2","_thug","_town_thug","_two","_two_speed","_up","_up_shadow","_up_speed"],[]],
 "3990127000":[false,["","_shadow","_shadow2"],[]],
-"3990138000":[false,[""],[]],
+"3990138000":[false,["","_speed"],[]],
 "3990134000":[false,["","_a","_angry","_left","_left_up","_right_up","_sad","_sad2","_shadow","_shy","_surprise","_surprise2","_2022","_2022_angry","_2022_angry_up","_2022_sad","_2022_sad2","_2022_sad2_up","_2022_sad_up","_2022_shadow","_2022_shy","_2022_shy_up","_2022_speed","_2022_surprise","_2022_surprise2","_2022_surprise2_up","_2022_surprise_up","_2022_up"],[]],
 "3990140000":[false,["","_a","_a_up","_a_up_speed","_up_speed"],[]],
 "3990136000":[false,["","_a","_a_shadow","_a_small","_a_up","_a_up_speed","_all","_all_speed","_left","_pinya","_shadow","_shadow2","_shadow3","_small","_speed","_speed2","_up","_up_blood","_up_shadow","_up_speed"],[]],
@@ -10866,7 +10873,7 @@
 "3992418000":[true,["","_angry","_angry_up","_angry_up_speed","_close","_close_up","_laugh","_laugh_up","_painful","_painful2","_painful2_up","_painful3","_painful3_up","_painful_up","_shout","_shout_up","_surprise","_surprise_up","_up"],[]],
 "3992423000":[false,["","_a","_a_angry","_a_angry_light","_a_angry_up","_a_close","_a_close_light","_a_close_up","_a_cry","_a_cry_light","_a_cry_up","_a_ghost","_a_ghost_shadow","_a_ghost_vanish1","_a_ghost_vanish2","_a_light","_a_serious","_a_serious_ghost","_a_serious_light","_a_serious_up","_a_shadow","_a_shout","_a_shout_light","_a_shout_up","_a_surprise","_a_surprise_light","_a_surprise_up","_a_up","_angry","_angry_light","_angry_up","_close","_close_light","_close_up","_cry","_cry_light","_cry_up","_light","_serious","_serious_ghost","_serious_light","_serious_up","_shout","_shout_light","_shout_up","_surprise","_surprise_light","_surprise_up","_up"],[]],
 "3992557000":[false,["","_up","_up_shadow"],[]],
-"3992499000":[false,["","_angry","_angry2","_angry2_up","_angry2_up2","_angry2_up_speed","_angry3","_angry3_up","_angry3_up2","_angry4","_angry4_up","_angry4_up2","_angry4_up3","_angry_up","_angry_up2","_angry_up_speed","_cry","_cry_up","_cry_up2","_doya","_doya_up","_doya_up2","_eye_light","_laugh","_laugh_up","_laugh_up2","_sad","_sad_move","_sad_up","_sad_up2","_serious","_serious2","_serious2_up","_serious2_up2","_serious3","_serious3_up","_serious3_up2","_serious4","_serious4_up","_serious4_up2","_serious5","_serious5_up","_serious_up","_serious_up2","_shadow","_shout","_shout_up","_shout_up2","_shout_up_speed","_surprise","_surprise2","_surprise2_up","_surprise2_up2","_surprise2_up_speed","_surprise_up","_surprise_up2","_up","_up2","_up_move","_up_shadow"],[]],
+"3992499000":[false,["","_angry","_angry2","_angry2_up","_angry2_up2","_angry2_up_speed","_angry3","_angry3_up","_angry3_up2","_angry4","_angry4_up","_angry4_up2","_angry4_up3","_angry_up","_angry_up2","_angry_up_speed","_cry","_cry_up","_cry_up2","_doya","_doya_up","_doya_up2","_eye_light","_laugh","_laugh_up","_laugh_up2","_sad","_sad_move","_sad_up","_sad_up2","_serious","_serious2","_serious2_up","_serious2_up2","_serious3","_serious3_up","_serious3_up2","_serious4","_serious4_up","_serious4_up2","_serious5","_serious5_up","_serious_up","_serious_up2","_shadow","_shout","_shout_up","_shout_up2","_shout_up_speed","_surprise","_surprise2","_surprise2_up","_surprise2_up2","_surprise2_up_move","_surprise2_up_speed","_surprise_up","_surprise_up2","_up","_up2","_up_move","_up_shadow"],[]],
 "3992504000":[false,["","_ef_light","_laugh","_laugh_light","_laugh_up","_light","_shadow_light","_shout","_shout_light","_shout_up","_up","_up2","_up_light","_vanish"],[]],
 "3992995000":[false,["","_angry","_angry_up","_despair","_despair2","_despair2_up","_despair_up","_laugh","_laugh2","_laugh2_up","_laugh_up","_sad","_sad_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious_up","_shadow","_shout","_shout2","_shout2_up","_shout_up","_suddenly","_suddenly_up","_surprise","_surprise2","_surprise2_up","_surprise_up","_up"],[]],
 "3992509000":[false,["","_a","_a_up","_a_up_speed","_up"],[]],
@@ -11027,7 +11034,7 @@
 "3992699000":[false,[""],[]],
 "3992704000":[false,["","_a","_a_up"],[]],
 "3992709000":[false,["","_close","_close_up","_laugh","_laugh2","_laugh2_up","_laugh3","_laugh3_up","_laugh_up","_painful","_painful2","_painful2_up","_painful_up","_sad","_sad2","_sad2_up","_sad_up","_serious","_serious_up","_shout","_shout2","_shout2_up","_shout_up","_surprise","_surprise2","_surprise2_up","_surprise3","_surprise3_up","_surprise4","_surprise4_up","_surprise_up","_think","_think_up","_up","_up_shadow"],[]],
-"3992714000":[false,["","_close","_close_up","_cry","_cry2","_cry2_up","_cry_up","_laugh","_laugh_up","_painful","_painful_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious_up","_shadow","_shout","_shout_up","_surprise","_surprise2","_surprise2_up","_surprise_up","_think","_think_up","_up","_up_shadow"],[]],
+"3992714000":[false,["","_close","_close2","_close3","_close_up","_cry","_cry2","_cry2_up","_cry_up","_laugh","_laugh_up","_painful","_painful_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious_up","_shadow","_shout","_shout_up","_shout_up_speed","_surprise","_surprise2","_surprise2_up","_surprise_up","_think","_think_up","_up","_up_shadow"],[]],
 "3992719000":[false,["","_mood","_mood_up","_shadow","_think","_think_up","_up","_weak","_weak2","_weak2_up","_weak_up"],[]],
 "3992724000":[false,["","_a"],[]],
 "3992729000":[false,["","_up"],[]],
@@ -12190,7 +12197,7 @@
 "3993763000":[true,[],[]],
 "3993768000":[false,["","_a","_a_close","_a_close_up","_a_up","_a_up","_close"],[]],
 "3993786000":[false,["","_angry","_angry_up","_angry_up_speed","_close","_close_up","_laugh","_laugh_up","_painful","_painful_up","_shout","_shout_up","_shout_up_speed","_surprise","_surprise_up","_up"],[]],
-"3993767000":[false,["","_a","_a_close","_a_close_up","_a_cry","_a_cry_up","_a_laugh","_a_laugh2","_a_laugh2_up","_a_laugh_up","_a_painful","_a_painful_up","_a_sad","_a_sad2","_a_sad2_up","_a_sad_up","_a_serious","_a_serious2","_a_serious2_up","_a_serious3","_a_serious3_up","_a_serious4","_a_serious4_up","_a_serious5","_a_serious5_up","_a_serious_up","_a_shout","_a_shout_up","_a_surprise","_a_surprise_up","_a_up","_b","_b_close","_b_close_up","_b_cry","_b_cry_up","_b_laugh","_b_laugh2","_b_laugh2_up","_b_laugh_up","_b_painful","_b_painful_move","_b_painful_up","_b_sad","_b_sad2","_b_sad2_up","_b_sad_up","_b_serious","_b_serious2","_b_serious2_up","_b_serious3","_b_serious3_up","_b_serious4","_b_serious4_up","_b_serious5","_b_serious5_up","_b_serious_up","_b_shadow","_b_shout","_b_shout_up","_b_surprise","_b_surprise_up","_b_up","_b_up_shadow","_close","_close_up","_cry","_cry_up","_laugh","_laugh2","_laugh2_up","_laugh_up","_painful","_painful_up","_sad","_sad2","_sad2_up","_sad_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious4","_serious4_up","_serious5","_serious5_up","_serious_up","_shadow","_shout","_shout_up","_shout_up_speed","_surprise","_surprise_up","_up","_up_shadow"],[]],
+"3993767000":[false,["","_a","_a_close","_a_close_up","_a_cry","_a_cry_up","_a_laugh","_a_laugh2","_a_laugh2_up","_a_laugh_up","_a_painful","_a_painful_up","_a_sad","_a_sad2","_a_sad2_up","_a_sad_up","_a_serious","_a_serious2","_a_serious2_up","_a_serious3","_a_serious3_up","_a_serious4","_a_serious4_up","_a_serious5","_a_serious5_up","_a_serious_up","_a_shout","_a_shout_up","_a_surprise","_a_surprise_up","_a_up","_b","_b_close","_b_close_up","_b_cry","_b_cry_up","_b_laugh","_b_laugh2","_b_laugh2_up","_b_laugh_up","_b_painful","_b_painful_move","_b_painful_up","_b_sad","_b_sad2","_b_sad2_up","_b_sad_up","_b_serious","_b_serious2","_b_serious2_up","_b_serious3","_b_serious3_up","_b_serious4","_b_serious4_up","_b_serious5","_b_serious5_up","_b_serious_up","_b_shadow","_b_shout","_b_shout_up","_b_surprise","_b_surprise_up","_b_up","_b_up_shadow","_close","_close_up","_cry","_cry_up","_laugh","_laugh2","_laugh2_up","_laugh_up","_painful","_painful_up","_sad","_sad2","_sad2_up","_sad_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious4","_serious4_up","_serious5","_serious5_up","_serious_up","_shadow","_shout","_shout_up","_shout_up_speed","_surprise","_surprise_up","_surprise_up_speed2","_up","_up_shadow"],[]],
 "3993790000":[false,["","_angry","_angry_up","_laugh","_laugh_up","_painful","_painful_up","_serious","_serious2","_serious2_up","_serious_up","_up"],[]],
 "3993789000":[false,["","_angry","_angry_up","_laugh","_laugh_up","_painful","_painful_up","_serious","_serious2","_serious2_up","_serious_up","_up"],[]],
 "3993787000":[false,["","_angry","_angry_up","_close","_close_up","_laugh","_laugh_up","_painful","_painful_up","_shout","_shout_up","_surprise","_surprise_up","_up"],[]],
@@ -12267,12 +12274,12 @@
 "3993869000":[false,["","_up"],[]],
 "3993870000":[true,["","_angry","_angry_up","_close","_close_up","_laugh","_laugh2","_laugh2_up","_laugh3","_laugh3_up","_laugh_up","_painful","_painful_up","_painful_up_speed","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious_up","_shadow","_think","_think_up","_up","_weak","_weak_up"],[]],
 "3993871000":[false,[""],[]],
-"3993872000":[true,["","_close","_close3","_close_up","_cry","_cry_up","_cry_up_speed","_despair","_despair_up","_laugh","_laugh_up","_laugh_up_speed","_right","_sad","_sad2","_sad2_up","_sad_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious4","_serious4_up","_serious_up","_shout","_shout2","_shout2_up","_shout_up","_shout_up_speed","_surprise","_surprise_up","_surprise_up_speed","_up","_weak","_weak_up"],[]],
-"3993873000":[true,["","_close","_close2","_close3","_close_up","_close_up_speed","_shout","_shout_up","_shout_up2","_shout_up_speed","_surprise","_surprise2","_surprise2_up","_surprise2_up_speed","_surprise_up","_surprise_up_speed","_up","_up_speed","_vanish1","_vanish2","_weak","_weak2","_weak2_up","_weak2_up_speed","_weak3","_weak_up","_weak_up_speed"],[]],
+"3993872000":[true,["","_close","_close3","_close3_up","_close6","_close_up","_cry","_cry_up","_cry_up_speed","_despair","_despair_up","_laugh","_laugh_up","_laugh_up_speed","_right","_sad","_sad2","_sad2_up","_sad_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious4","_serious4_up","_serious_up","_shout","_shout2","_shout2_up","_shout_up","_shout_up_speed","_shout_up_speed2","_surprise","_surprise_up","_surprise_up_speed","_up","_weak","_weak_up"],[]],
+"3993873000":[true,["","_close","_close2","_close2_up","_close3","_close_up","_close_up_speed","_shout","_shout_up","_shout_up2","_shout_up_speed","_shout_up_vanish2","_surprise","_surprise2","_surprise2_up","_surprise2_up_speed","_surprise_up","_surprise_up_speed","_up","_up_speed","_vanish1","_vanish2","_weak","_weak2","_weak2_up","_weak2_up_speed","_weak3","_weak_up","_weak_up_speed"],[]],
 "3993874000":[true,["","_angry","_angry_up","_angry_up2","_angry_up_speed","_close","_close_up","_close_up2","_cry","_cry2","_cry2_up","_cry2_up2","_cry_up","_cry_up2","_ghost_light","_laugh","_laugh2","_laugh2_up","_laugh2_up2","_laugh_up","_laugh_up2","_serious","_serious2","_serious2_up","_serious2_up2","_serious3","_serious3_up","_serious3_up2","_serious4","_serious4_up","_serious4_up2","_serious_bonno","_serious_up","_serious_up2","_shadow","_shock","_shock_up","_shock_up2","_shout","_shout_up","_shout_up2","_shout_up_speed","_shy","_shy_up","_shy_up2","_surprise","_surprise2","_surprise2_up","_surprise2_up2","_surprise2_up_speed","_surprise_up","_surprise_up2","_up","_up2","_up_shadow","_up_speed"],[]],
-"3993875000":[true,["","_close","_close2","_close_up","_laugh","_laugh2","_laugh2_up","_laugh_up","_sad","_sad2","_sad2_up","_sad_up","_sad_up_speed","_serious","_serious_speed","_serious_up","_serious_up_speed","_shadow","_shout","_shout2","_shout2_up","_shout_up","_shout_up_speed","_suddenly","_suddenly_up","_suddenly_up_speed","_surprise","_up","_up_shadow"],[]],
+"3993875000":[true,["","_close","_close2","_close_up","_laugh","_laugh2","_laugh2_up","_laugh_up","_sad","_sad2","_sad2_up","_sad_up","_sad_up_speed","_serious","_serious_speed","_serious_up","_serious_up_speed","_shadow","_shout","_shout2","_shout2_up","_shout3","_shout3_up","_shout3_up_speed","_shout_up","_shout_up_speed","_suddenly","_suddenly_up","_suddenly_up_speed","_surprise","_up","_up_shadow"],[]],
 "3993876000":[false,["","_a","_b","_c","_d","_open"],[]],
-"3993888000":[false,["","_left","_left_light","_shadow","_up","_up_shadow","_vanish1","_vanish2","_vanish3"],[]],
+"3993888000":[false,["","_left","_left_light","_move","_shadow","_speed2","_up","_up_shadow","_up_speed","_vanish1","_vanish2","_vanish3"],[]],
 "3993877000":[false,["","_close","_close_up","_close_up_speed","_laugh","_laugh_up","_laugh_up_speed","_up","_up_shadow","_up_speed"],[]],
 "3993878000":[false,["","_close","_close_up","_close_up_speed","_painful","_painful_up","_painful_up_speed","_shadow","_shout","_shout_shadow","_shout_up","_shout_up_speed","_surprise","_surprise_up","_surprise_up_speed","_surprise_up_speed2","_up","_up_speed","_up_vanish1","_up_vanish2"],[]],
 "3993879000":[false,["","_a","_a_shadow","_a_speed","_shadow","_up","_up_speed"],[]],
@@ -12591,7 +12598,7 @@
 "3994199000":[false,["","_a","_a_up","_close","_close_up","_cry","_cry_up","_laugh","_laugh_up","_laugh_up_speed","_painful","_painful_up","_serious","_serious2","_serious2_up","_serious3","_serious3_up","_serious4","_serious4_up","_serious_up","_shadow","_surprise","_surprise_up","_up"],[]],
 "3994232000":[false,["","_up","_up_speed"],[]],
 "3994233000":[false,["","_a","_up","_up_shadow"],[]],
-"3994271000":[false,["","_angry","_angry_up","_angry_up_speed","_close","_close_up","_close_up_speed","_cry","_cry2","_cry2_up","_cry2_up_speed","_cry_up","_cry_up_speed","_eyeline","_eyeline_up","_eyeline_up_speed","_laugh","_laugh2","_laugh2_up","_laugh2_up_speed","_laugh_up","_laugh_up_speed","_painful","_painful2","_painful2_up","_painful2_up_speed","_painful3","_painful3_up","_painful3_up_speed","_painful_up","_painful_up_speed","_serious","_serious_up","_serious_up_speed","_shout","_shout2","_shout2_up","_shout2_up_speed","_shout3","_shout3_up","_shout3_up_speed","_shout_up","_shout_up_speed","_surprise","_surprise2","_surprise2_up","_surprise2_up_speed","_surprise_up","_surprise_up_speed","_up","_up_speed","_weak","_weak_up","_weak_up_speed"],[]],
+"3994271000":[false,["","_angry","_angry_up","_angry_up_speed","_close","_close2","_close_up","_close_up_speed","_cry","_cry2","_cry2_up","_cry2_up_speed","_cry_up","_cry_up_speed","_eyeline","_eyeline_up","_eyeline_up_speed","_laugh","_laugh2","_laugh2_up","_laugh2_up_speed","_laugh_up","_laugh_up_speed","_painful","_painful2","_painful2_up","_painful2_up_speed","_painful3","_painful3_up","_painful3_up_speed","_painful_up","_painful_up_speed","_serious","_serious_up","_serious_up_speed","_shout","_shout2","_shout2_up","_shout2_up_speed","_shout3","_shout3_up","_shout3_up_speed","_shout_up","_shout_up_speed","_surprise","_surprise2","_surprise2_up","_surprise2_up_speed","_surprise_up","_surprise_up_speed","_up","_up_speed","_weak","_weak_up","_weak_up_speed"],[]],
 "3994243000":[false,["","_shadow","_up","_up_speed"],[]],
 "3994235000":[false,["","_close","_close_up","_serious","_serious2","_serious2_up","_serious_up","_surprise","_surprise2","_surprise2_up","_surprise_up","_up"],[]],
 "3994236000":[false,["","_up"],[]],
@@ -12977,7 +12984,18 @@
 "3994698000":[false,["","_up"],[]],
 "3994699000":[false,["","_laugh2","_laugh2_up","_laugh3","_laugh3_up","_sad3","_sad3_up","_suddenly","_suddenly_up","_up"],[]],
 "3994785000":[false,["","_close","_close_up","_laugh","_laugh2","_laugh2_up","_laugh_up","_painful","_painful2","_painful2_up","_painful_up","_serious","_serious2","_serious2_up","_serious_up","_shout","_shout2","_shout2_up","_shout_up","_surprise","_surprise_up","_up"],[]],
-"3994703000":[false,["","_up","_up_speed2"],[]]
+"3994703000":[false,["","_up","_up_speed2"],[]],
+"3994705000":[false,["","_angry","_angry_speed","_angry_up","_angry_up_speed","_cry","_cry_speed","_cry_up","_cry_up_speed","_shadow","_shadow_speed","_shadow_vanish1","_shadow_vanish2","_shadow_vanish3","_shadow_vanish4","_speed","_up","_up_shadow","_up_shadow_speed","_up_speed","_up_vanish1","_up_vanish2","_vanish1","_vanish2"],[]],
+"3994706000":[true,["","_angry","_angry_speed","_angry_up","_angry_up2_shadow","_angry_up_speed","_cry","_cry_speed","_cry_up","_cry_up_speed","_laugh","_laugh_speed","_laugh_up","_laugh_up_speed","_serious","_serious_speed","_serious_up","_serious_up_speed","_shadow","_shadow2","_shout","_shout_speed","_shout_up","_shout_up2_speed2","_shout_up_speed","_speed","_suddenly","_suddenly_speed","_suddenly_up","_suddenly_up_speed","_surprise","_surprise_speed","_surprise_up","_surprise_up_speed","_up","_up2","_up_shadow","_up_speed"],[]],
+"3994707000":[false,["","_angry","_angry_move","_angry_up","_cry","_cry_up","_laugh","_laugh_up","_serious","_serious_move","_serious_up","_serious_up_speed","_shout","_shout_up","_shout_up_speed","_suddenly","_suddenly_up","_surprise","_surprise_up","_up","_up_speed"],[]],
+"3994708000":[false,["","_angry","_angry_up","_cry","_cry_up","_laugh","_laugh_up","_serious","_serious_up","_shout","_shout_up","_shout_up_speed","_suddenly","_suddenly_up","_surprise","_surprise_up","_up","_up_speed"],[]],
+"3994709000":[true,["","_a","_a_laugh","_a_laugh_up","_a_mood","_a_mood_up","_a_sad","_a_serious","_a_shout","_a_shout_up","_a_surprise","_a_up","_laugh","_laugh_up","_laugh_up2","_laugh_up_speed","_mood","_mood_up","_mood_up2","_mood_up_speed","_sad","_sad_up","_sad_up2","_sad_up_speed","_serious","_serious_up","_serious_up2","_serious_up_speed","_shout","_shout_up","_shout_up2","_shout_up_speed","_surprise","_surprise_up","_surprise_up2","_surprise_up_speed","_up","_up2","_up2_speed","_up_speed"],[]],
+"3994710000":[false,["","_up","_up_speed"],[]],
+"3994711000":[false,["","_up","_up_speed"],[]],
+"3994714000":[true,["","_ghost","_up","_up_ghost","_up_ghost_shadow","_up_speed"],[]],
+"3994715000":[false,["","_speed","_up","_up_shadow","_up_speed"],[]],
+"3994716000":[false,["","_up","_up_speed","_up_vanish1","_up_vanish2","_vanish1","_vanish2"],[]],
+"3994717000":[false,["","_four","_shadow","_three","_up","_up_shadow","_up_speed"],[]]
 },
 "profile_npcs":
 {
@@ -13131,7 +13149,18 @@
 "142":0,
 "143":0,
 "144":0,
-"145":0
+"145":0,
+"147":0,
+"149":0,
+"146":0,
+"148":0,
+"150":0,
+"151":0,
+"152":0,
+"153":0,
+"154":0,
+"155":0,
+"156":0
 },
 "profile_arts":
 {
@@ -13527,7 +13556,20 @@
 "40034":0,
 "40035":0,
 "40036":0,
-"40037":0
+"40037":0,
+"40040":0,
+"50005":0,
+"40038":0,
+"40039":0,
+"40043":0,
+"40041":0,
+"40045":0,
+"40042":0,
+"40044":0,
+"40046":0,
+"40047":0,
+"40048":0,
+"40049":0
 },
 "arca3_maps":
 {
@@ -24098,12 +24140,12 @@
 "1040806000":"/w Fusion_Mobius /e light /t harp /a ssr /n fusion mobius /y フュージョンメビウス 2017-05-19",
 "1040115700":"/w Futsunomitama /e light /t dagger /a ssr /n futsunomitama /c illustrious /y 布都御魂 2022-12-26",
 "1040019300":"/w Gachatti /e wind /t sabre /a ssr /n gachatti /c collab /y ガチャッティ 2019-12-07",
-"1040205900":"/w Gae_Bulg_(Dark) /e dark /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ",
-"1040205600":"/w Gae_Bulg_(Earth) /e earth /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ",
-"1040200900":"/w Gae_Bulg_(Fire) /e fire /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ",
-"1040205800":"/w Gae_Bulg_(Light) /e light /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ",
-"1040205500":"/w Gae_Bulg_(Water) /e water /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ",
-"1040205700":"/w Gae_Bulg_(Wind) /e wind /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ",
+"1040205900":"/w Gae_Bulg_(Dark) /e dark /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ 2016-03-10",
+"1040205600":"/w Gae_Bulg_(Earth) /e earth /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ 2016-03-10",
+"1040200900":"/w Gae_Bulg_(Fire) /e fire /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ 2016-03-10",
+"1040205800":"/w Gae_Bulg_(Light) /e light /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ 2016-03-10",
+"1040205500":"/w Gae_Bulg_(Water) /e water /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ 2016-03-10",
+"1040205700":"/w Gae_Bulg_(Wind) /e wind /t spear /a ssr /n gae bulg /c superlative /y ゲイボルグ 2016-03-10",
 "1040207100":"/w Gae_Derg /e earth /t spear /a ssr /n gae derg /y ゲイダーグ 2017-01-31",
 "1040212100":"/w Galactic_Impact /e wind /t spear /a ssr /n galactic impact /y ギャラクティカインパクト 2019-01-31",
 "1040619500":"/w Galgalim_of_Gales /e wind /t melee /a ssr /n galgalim of gales /c grand /y 天風の鋭輪 2024-12-31",
@@ -27249,9 +27291,24 @@
 "3710265000":"/w Sandira /x sandira /k little red riding horse /n sandira /y 2026-12-25",
 "3040691000":"/w Mapra /e wind /a ssr /n mapra /c grand 13buddhas /b human /s male /t attack /p spear axe /y マプラ koki uchiyama 内山昂輝 2026-12-28",
 "3040695000":"/w Nozuchi /e earth /a ssr /n nozuchi /b unknown /s male /t special /p melee staff /y ノヅチ minoru shiraishi 白石稔 2026-12-28",
-"2040466000":"/w Urhirsch /e wind /a ssr /n urhirsch /c acies /y 2026-12-28",
-"1040221900":"/w Spear_of_Great_Strength /e wind /t spear /a ssr /n spear of great strength /c grand /y 2026-12-28",
-"1040622900":"/w Tsuchinuckle /e earth /t melee /a ssr /n tsuchinuckle /y 2026-12-28"
+"2040466000":"/w Urhirsch /e wind /a ssr /n urhirsch /c acies /y ウーア・ヒルシュ 2026-12-28",
+"1040221900":"/w Spear_of_Great_Strength /e wind /t spear /a ssr /n spear of great strength /c grand /y 大精進槍 2026-12-28",
+"1040622900":"/w Tsuchinuckle /e earth /t melee /a ssr /n tsuchinuckle /y 2026-12-28",
+"3994705000":"/n wraith",
+"3994706000":"/n makara /b harvin /s female /y マカラ momoko seto 瀬戸桃子",
+"3994707000":"/n makara /b harvin /s female /y マカラ momoko seto 瀬戸桃子",
+"3994708000":"/n makara /b harvin /s female /y マカラ momoko seto 瀬戸桃子",
+"3994709000":"/n vairocara /b erune /s female /y ビルシャラ fuka izumi 和泉風花",
+"3994710000":"/x makara /n sakamata",
+"3994711000":"/n sakamata",
+"3994714000":"/x makara /n shachi /y シャチ risa shimizu 清水理沙",
+"3994715000":"/n shachi /y シャチ risa shimizu 清水理沙",
+"3994716000":"/x abyssal calamity /n shachi /y シャチ risa shimizu 清水理沙",
+"3994717000":"/n calamitous blight",
+"9103671":"/f other-boss /e water /n calamitous blight",
+"9103683":"/f other-boss /e water /n abyssal calamity",
+"9103693":"/f other-boss /e water /n abyssal calamity",
+"2040465000":"/w Snapshot_of_Divine_Union /e light /a ssr /n snapshot of divine union /y 十二神将勢揃之図 2026-12-29"
 },
 "evt_lookup":
 {
@@ -27269,6 +27326,7 @@
 "a tale of skyborn bonds":["160613"],
 "a thousand reasons":["180430"],
 "a walk on the wild side":["190331"],
+"a whale of a tale the 4th divine generals assembly":["261229"],
 "alchemist astray":["170430"],
 "alchemist's desire":["201028"],
 "and you":["230225","230303","230310"],
@@ -28388,7 +28446,8 @@
 "261217":[1,"",null,null,[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]],
 "261221":[1,"",null,null,[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]],
 "261222":[1,"",null,null,[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]],
-"261225":[1,"Auld Lang Syne A Tribute to the Twelve","98020",null,[],[],["scene_evt261225_31_a.jpg","scene_evt261225_31_b.jpg","scene_evt261225_31_c.jpg","scene_evt261225_31_d.jpg","scene_evt261225_32.jpg","scene_evt261225_33.jpg","scene_evt261225_34.jpg","scene_evt261225_35.jpg","scene_evt261225_36_a.jpg","scene_evt261225_36_b.jpg","scene_evt261225_41_a.jpg","scene_evt261225_41_b.jpg","scene_evt261225_41_c.jpg"],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]]
+"261225":[1,"Auld Lang Syne A Tribute to the Twelve","98020",null,[],[],["scene_evt261225_31_a.jpg","scene_evt261225_31_b.jpg","scene_evt261225_31_c.jpg","scene_evt261225_31_d.jpg","scene_evt261225_32.jpg","scene_evt261225_33.jpg","scene_evt261225_34.jpg","scene_evt261225_35.jpg","scene_evt261225_36_a.jpg","scene_evt261225_36_b.jpg","scene_evt261225_37_a.jpg","scene_evt261225_37_b.jpg","scene_evt261225_38.jpg","scene_evt261225_39.jpg","scene_evt261225_40_a.jpg","scene_evt261225_40_b.jpg","scene_evt261225_41_a.jpg","scene_evt261225_41_b.jpg","scene_evt261225_41_c.jpg"],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]],
+"261229":[7,"A Whale of a Tale The 4th Divine Generals Assembly","98160",null,["scene_evt261229_op_01.png","scene_evt261229_op_01_b.png","scene_evt261229_op_02.png","scene_evt261229_op_03.png","scene_evt261229_op_04.png","scene_evt261229_op_05.png","scene_evt261229_op_06.png"],["scene_evt261229_ed_01.png","scene_evt261229_ed_02.png","scene_evt261229_ed_02_a.png","scene_evt261229_ed_30.jpg","scene_evt261229_ed_31.jpg","scene_evt261229_ed_31_a.jpg","scene_evt261229_ed_31_b.jpg","scene_evt261229_ed_31_c.jpg","scene_evt261229_ed_32.jpg"],[],["scene_evt261229_cp01_01.png","scene_evt261229_cp01_01_b.png","scene_evt261229_cp01_01_c_mood.png","scene_evt261229_cp01_01_c_serious.png","scene_evt261229_cp01_02_a.png","scene_evt261229_cp01_02_a_laugh.png","scene_evt261229_cp01_02_a_mood.png","scene_evt261229_cp01_02_a_sad.png","scene_evt261229_cp01_03.png","scene_evt261229_cp01_04.png","scene_evt261229_cp01_06.png","scene_evt261229_cp01_07_a.png","scene_evt261229_cp01_07_a_move.png","scene_evt261229_cp01_08_b.png","scene_evt261229_cp01_08_c.png","scene_evt261229_cp01_09.png","scene_evt261229_cp01_10.png","scene_evt261229_cp01_10_a.png","scene_evt261229_cp01_10_b.png","scene_evt261229_cp01_12.png","scene_evt261229_cp01_12_a.png","scene_evt261229_cp01_13.png","scene_evt261229_cp01_13_a.png","scene_evt261229_cp01_30.jpg","scene_evt261229_cp01_31.jpg","scene_evt261229_cp01_32.jpg","scene_evt261229_cp01_33.jpg","scene_evt261229_cp01_33_a.jpg","scene_evt261229_cp01_33_b.jpg","scene_evt261229_cp01_34.jpg","scene_evt261229_cp01_34_a.jpg","scene_evt261229_cp01_35.jpg","scene_evt261229_cp01_36.jpg","scene_evt261229_cp01_37.jpg","scene_evt261229_cp01_37_a.jpg","scene_evt261229_cp01_37_b.jpg","scene_evt261229_cp01_39.jpg","scene_evt261229_cp01_39_a.jpg","scene_evt261229_cp01_39_b.jpg","scene_evt261229_cp01_41.jpg","scene_evt261229_cp01_42.jpg","scene_evt261229_cp01_45.jpg","scene_evt261229_cp01_47.jpg"],["scene_evt261229_cp02_01.png","scene_evt261229_cp02_02.png","scene_evt261229_cp02_03.png","scene_evt261229_cp02_04.png","scene_evt261229_cp02_05.png","scene_evt261229_cp02_06.png","scene_evt261229_cp02_11.png","scene_evt261229_cp02_11_a.png","scene_evt261229_cp02_11_b.png","scene_evt261229_cp02_11_c.png","scene_evt261229_cp02_30.jpg","scene_evt261229_cp02_30_a.jpg","scene_evt261229_cp02_31.jpg","scene_evt261229_cp02_31_a.jpg","scene_evt261229_cp02_33_a.jpg","scene_evt261229_cp02_33_b.jpg","scene_evt261229_cp02_33_c.jpg","scene_evt261229_cp02_33_d.jpg","scene_evt261229_cp02_35.jpg","scene_evt261229_cp02_35_a.jpg","scene_evt261229_cp02_36.jpg","scene_evt261229_cp02_36_a.jpg","scene_evt261229_cp02_36_b.jpg","scene_evt261229_cp02_37.jpg","scene_evt261229_cp02_38.jpg","scene_evt261229_cp02_38_a.jpg","scene_evt261229_cp02_38_b.jpg","scene_evt261229_cp02_38_c.jpg","scene_evt261229_cp02_38_d.jpg","scene_evt261229_cp02_38_e.jpg","scene_evt261229_cp02_38_f.jpg","scene_evt261229_cp02_40.jpg","scene_evt261229_cp02_40_a.jpg","scene_evt261229_cp02_40_b.jpg","scene_evt261229_cp02_40_c.jpg","scene_evt261229_cp02_40_d.jpg","scene_evt261229_cp02_40_e.jpg","scene_evt261229_cp02_40_f.jpg","scene_evt261229_cp02_40_g.jpg","scene_evt261229_cp02_41.jpg","scene_evt261229_cp02_41_a.jpg","scene_evt261229_cp02_41_b.jpg","scene_evt261229_cp02_42.jpg","scene_evt261229_cp02_42_a.jpg","scene_evt261229_cp02_43.jpg","scene_evt261229_cp02_43_a.jpg","scene_evt261229_cp02_44.jpg","scene_evt261229_cp02_45.jpg","scene_evt261229_cp02_46.jpg","scene_evt261229_cp02_47.jpg","scene_evt261229_cp02_47_a.jpg"],["scene_evt261229_cp03_01.png","scene_evt261229_cp03_02.png","scene_evt261229_cp03_03.png","scene_evt261229_cp03_04.png","scene_evt261229_cp03_05.png","scene_evt261229_cp03_06.png","scene_evt261229_cp03_07_a.png","scene_evt261229_cp03_31.jpg"],["scene_evt261229_cp04_01.png","scene_evt261229_cp04_01_a.png","scene_evt261229_cp04_01_b.png","scene_evt261229_cp04_02.png","scene_evt261229_cp04_03.png","scene_evt261229_cp04_04.png","scene_evt261229_cp04_05.png","scene_evt261229_cp04_06.png","scene_evt261229_cp04_30.jpg","scene_evt261229_cp04_32.jpg","scene_evt261229_cp04_32_a.jpg","scene_evt261229_cp04_33.jpg","scene_evt261229_cp04_34.jpg","scene_evt261229_cp04_35.jpg","scene_evt261229_cp04_36.jpg","scene_evt261229_cp04_37.jpg","scene_evt261229_cp04_38.jpg","scene_evt261229_cp04_39.jpg","scene_evt261229_cp04_40.jpg","scene_evt261229_cp04_41.jpg","scene_evt261229_cp04_42.jpg","scene_evt261229_cp04_42_a.jpg","scene_evt261229_cp04_43.jpg","scene_evt261229_cp04_44.jpg"],["scene_evt261229_cp05_01.png","scene_evt261229_cp05_02.png","scene_evt261229_cp05_03.png","scene_evt261229_cp05_04.png","scene_evt261229_cp05_04_close.png","scene_evt261229_cp05_04_close2.png","scene_evt261229_cp05_04_close3.png","scene_evt261229_cp05_04_shout.png","scene_evt261229_cp05_04_surprise.png","scene_evt261229_cp05_04_weak.png","scene_evt261229_cp05_04_weak2.png","scene_evt261229_cp05_05.png","scene_evt261229_cp05_06.png","scene_evt261229_cp05_07_b.png","scene_evt261229_cp05_07_c.png","scene_evt261229_cp05_10.png","scene_evt261229_cp05_11.png","scene_evt261229_cp05_11_a.png","scene_evt261229_cp05_12.png","scene_evt261229_cp05_13.png","scene_evt261229_cp05_14.png","scene_evt261229_cp05_30.jpg","scene_evt261229_cp05_31.jpg","scene_evt261229_cp05_32.jpg","scene_evt261229_cp05_33.jpg","scene_evt261229_cp05_33_a.jpg","scene_evt261229_cp05_34.jpg","scene_evt261229_cp05_36.jpg"],["scene_evt261229_cp06_01.png","scene_evt261229_cp06_02.png","scene_evt261229_cp06_02_a.png","scene_evt261229_cp06_02_b.png","scene_evt261229_cp06_03.png","scene_evt261229_cp06_03_a.png","scene_evt261229_cp06_03_b.png","scene_evt261229_cp06_03_c.png","scene_evt261229_cp06_03_d.png","scene_evt261229_cp06_03_e.png","scene_evt261229_cp06_03_f.png","scene_evt261229_cp06_03_g.png","scene_evt261229_cp06_03_h.png","scene_evt261229_cp06_03_i.png","scene_evt261229_cp06_03_j.png","scene_evt261229_cp06_03_k.png","scene_evt261229_cp06_05.png","scene_evt261229_cp06_06.png","scene_evt261229_cp06_08_a.png","scene_evt261229_cp06_08_b.png","scene_evt261229_cp06_08_c.png","scene_evt261229_cp06_08_d.png","scene_evt261229_cp06_30.jpg","scene_evt261229_cp06_31.jpg","scene_evt261229_cp06_32.jpg","scene_evt261229_cp06_32_a.jpg","scene_evt261229_cp06_33.jpg","scene_evt261229_cp06_34.jpg","scene_evt261229_cp06_35.jpg","scene_evt261229_cp06_35_a.jpg","scene_evt261229_cp06_36.jpg","scene_evt261229_cp06_37.jpg","scene_evt261229_cp06_38.jpg","scene_evt261229_cp06_39.jpg","scene_evt261229_cp06_40.jpg","scene_evt261229_cp06_41.jpg","scene_evt261229_cp06_42.jpg","scene_evt261229_cp06_42_a.jpg","scene_evt261229_cp06_44.jpg","scene_evt261229_cp06_44_a.jpg","scene_evt261229_cp06_44_b.jpg","scene_evt261229_cp06_44_c.jpg","scene_evt261229_cp06_45.jpg","scene_evt261229_cp06_46_a.jpg","scene_evt261229_cp06_46_b.jpg","scene_evt261229_cp06_46_c.jpg","scene_evt261229_cp06_47.jpg","scene_evt261229_cp06_47_a.jpg","scene_evt261229_cp06_48.jpg","scene_evt261229_cp06_49.jpg","scene_evt261229_cp06_50.jpg","scene_evt261229_cp06_50_a.jpg","scene_evt261229_cp06_50_b.jpg","scene_evt261229_cp06_51.jpg","scene_evt261229_cp06_52.jpg"],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]]
 },
 "skills":
 {
@@ -31366,7 +31425,8 @@
 "3034":[["3034_3"]],
 "3040":[["3040_3"]],
 "3041":[["3041_3"]],
-"3039":[["3039_4"]]
+"3039":[["3039_4"]],
+"3048":[["3048_1"]]
 },
 "subskills":
 {
@@ -33835,7 +33895,8 @@
 "98040":0,
 "98200":0,
 "98020":0,
-"98220":0
+"98220":0,
+"98160":0
 },
 "free":
 {

@@ -12,14 +12,14 @@
                     "name":"Year 2027 (? ? ?)",
                     "icon":"../GBFML/assets/webp/icon/year_2014.webp",
                     "target":"characters",
-                    "arg1":[0, -1, 0, -1, 699, 999],
+                    "arg1":[0, -1, 0, -1, 696, 999],
                     "reverse":1
                 },
                 {
                     "name":"Year 2026 (Horse)",
                     "icon":"../GBFML/assets/webp/icon/year_2026_(horse).webp",
                     "target":"characters",
-                    "arg1":[0, -1, 0, -1, 635, 699],
+                    "arg1":[0, -1, 0, -1, 635, 696],
                     "reverse":1
                 },
                 {

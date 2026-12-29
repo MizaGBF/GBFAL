@@ -4018,6 +4018,17 @@
 "3994698000":"/x nehan /n shuxin /b erune /s male /y シュシン takashi kondō 近藤隆 /_",
 "3994699000":"/n lyria /b human /s female /y ルリア nao tōyama 東山奈央",
 "3994703000":"/n hundredfold offering",
+"3994705000":"/n wraith",
+"3994706000":"/n makara /b harvin /s female /y マカラ momoko seto 瀬戸桃子",
+"3994707000":"/n makara /b harvin /s female /y マカラ momoko seto 瀬戸桃子",
+"3994708000":"/n makara /b harvin /s female /y マカラ momoko seto 瀬戸桃子",
+"3994709000":"/n vairocara /b erune /s female /y ビルシャラ fuka izumi 和泉風花",
+"3994710000":"/x makara /n sakamata",
+"3994711000":"/n sakamata",
+"3994714000":"/x makara /n shachi /y シャチ risa shimizu 清水理沙",
+"3994715000":"/n shachi /y シャチ risa shimizu 清水理沙",
+"3994716000":"/x abyssal calamity /n shachi /y シャチ risa shimizu 清水理沙",
+"3994717000":"/n calamitous blight",
 "3994785000":"/n goblin mage /b unknown /s female /y ミニゴブ kotori koiwai 小岩井ことり",
 "1100021":"/e dark /n cave bat",
 "1100023":"/e dark /n cave bat",
@@ -6991,5 +7002,8 @@
 "9103593":"/e light /n papahlukruva",
 "9103603":"/e light /n papahlukruva",
 "9103613":"/e dark /n undying icon of heroism",
-"9103643":"/e null /n astral husk singularity proculus"
+"9103643":"/e null /n astral husk singularity proculus",
+"9103671":"/e water /n calamitous blight",
+"9103683":"/e water /n abyssal calamity",
+"9103693":"/e water /n abyssal calamity"
 }

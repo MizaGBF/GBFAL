@@ -2096,6 +2096,13 @@
 ],
 "sidestory_id":null
 },
+"98160":{
+"name":"A Whale of a Tale The 4th Divine Generals Assembly",
+"event_ids":[
+"261229"
+],
+"sidestory_id":null
+},
 "98200":{
 "name":"Happy Holidays! 2026",
 "event_ids":[
@@ -2104,7 +2111,7 @@
 "sidestory_id":null
 },
 "98220":{
-"name":"",
+"name":"Happy New Year! 2026",
 "event_ids":[],
 "sidestory_id":null
 },
