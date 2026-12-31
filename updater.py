@@ -5014,7 +5014,7 @@ class Updater():
             if len(element_id) != 10:
                 print(f"Warning: Invalid ID for {element_id}")
                 continue
-            if element_id.startswith(("302","303","304","371")):
+            if element_id.startswith(("302","303","304")):
                 index = "characters"
                 idx = CHARA_SCENE
                 add_type = ADD_CHAR

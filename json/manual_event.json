@@ -2112,7 +2112,9 @@
 },
 "98220":{
 "name":"Happy New Year! 2026",
-"event_ids":[],
+"event_ids":[
+"270101"
+],
 "sidestory_id":null
 },
 "class_event":{
