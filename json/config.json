@@ -9,91 +9,91 @@
             "icon":"../GBFML/assets/webp/icon/characters.webp",
             "childs":[
                 {
-                    "name":"Year 2027 (? ? ?)",
-                    "icon":"../GBFML/assets/webp/icon/year_2014.webp",
+                    "name":"Year 2027",
+                    "icon":"../GBFML/assets/webp/icon/year_2027.webp",
                     "target":"characters",
                     "arg1":[0, -1, 0, -1, 696, 999],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2026 (Horse)",
+                    "name":"Year 2026",
                     "icon":"../GBFML/assets/webp/icon/year_2026_(horse).webp",
                     "target":"characters",
                     "arg1":[0, -1, 0, -1, 635, 696],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2025 (Snake)",
+                    "name":"Year 2025",
                     "icon":"../GBFML/assets/webp/icon/year_2025_(snake).webp",
                     "target":"characters",
                     "arg1":[0, -1, 0, -1, 571, 635],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2024 (Dragon)",
+                    "name":"Year 2024",
                     "icon":"../GBFML/assets/webp/icon/year_2024_(dragon).webp",
                     "target":"characters",
                     "arg1":[75, 76, 0, -1, 504, 571],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2023 (Rabbit)",
+                    "name":"Year 2023",
                     "icon":"../GBFML/assets/webp/icon/year_2023_(rabbit).webp",
                     "target":"characters",
                     "arg1":[0, -1, 0, -1, 443, 504],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2022 (Tiger)",
+                    "name":"Year 2022",
                     "icon":"../GBFML/assets/webp/icon/year_2022_(tiger).webp",
                     "target":"characters",
                     "arg1":[0, -1, 0, -1, 379, 443],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2021 (Ox)",
+                    "name":"Year 2021",
                     "icon":"../GBFML/assets/webp/icon/year_2021_(ox).webp",
                     "target":"characters",
                     "arg1":[74, 75, 0, -1, 316, 379],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2020 (Rat)",
+                    "name":"Year 2020",
                     "icon":"../GBFML/assets/webp/icon/year_2020_(rat).webp",
                     "target":"characters",
                     "arg1":[73, 74, 281, 323, 256, 316],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2019 (Pig)",
+                    "name":"Year 2019",
                     "icon":"../GBFML/assets/webp/icon/year_2019_(pig).webp",
                     "target":"characters",
                     "arg1":[72, 73, 263, 281, 199, 256],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2018 (Dog)",
+                    "name":"Year 2018",
                     "icon":"../GBFML/assets/webp/icon/year_2018_(dog).webp",
                     "target":"characters",
                     "arg1":[71, 72, 233, 263, 149, 199],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2017 (Chicken)",
+                    "name":"Year 2017",
                     "icon":"../GBFML/assets/webp/icon/year_2017_(chicken).webp",
                     "target":"characters",
                     "arg1":[0, -1, 173, 233, 108, 149],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2016 (Monkey)",
+                    "name":"Year 2016",
                     "icon":"../GBFML/assets/webp/icon/year_2016_(monkey).webp",
                     "target":"characters",
                     "arg1":[47, 71, 113, 173, 72, 108],
                     "reverse":1
                 },
                 {
-                    "name":"Year 2015 (Sheep)",
+                    "name":"Year 2015",
                     "icon":"../GBFML/assets/webp/icon/year_2015_(sheep).webp",
                     "target":"characters",
                     "arg1":[30, 47, 51, 113, 30, 72],
@@ -911,17 +911,17 @@
                     ]
                 },
                 {
-                    "name": "Year 2027 (? ? ?)",
-                    "icon": "../GBFML/assets/webp/icon/year_2014.webp",
+                    "name": "Year 2027",
+                    "icon": "../GBFML/assets/webp/icon/year_2027.webp",
                     "target": "npcs",
                     "arg1": "99",
                     "arg2": [
-                        4900,
+                        4786,
                         9999
                     ]
                 },
                 {
-                    "name": "Year 2026 (Horse)",
+                    "name": "Year 2026",
                     "icon": "../GBFML/assets/webp/icon/year_2026_(horse).webp",
                     "childs": [
                         {
@@ -939,13 +939,13 @@
                             "arg1": "99",
                             "arg2": [
                                 4491,
-                                4900
+                                4786
                             ]
                         }
                     ]
                 },
                 {
-                    "name": "Year 2025 (Snake)",
+                    "name": "Year 2025",
                     "icon": "../GBFML/assets/webp/icon/year_2025_(snake).webp",
                     "childs": [
                         {
@@ -969,7 +969,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2024 (Dragon)",
+                    "name": "Year 2024",
                     "icon": "../GBFML/assets/webp/icon/year_2024_(dragon).webp",
                     "childs": [
                         {
@@ -993,7 +993,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2023 (Rabbit)",
+                    "name": "Year 2023",
                     "icon": "../GBFML/assets/webp/icon/year_2023_(rabbit).webp",
                     "childs": [
                         {
@@ -1017,7 +1017,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2022 (Tiger)",
+                    "name": "Year 2022",
                     "icon": "../GBFML/assets/webp/icon/year_2022_(tiger).webp",
                     "childs": [
                         {
@@ -1041,7 +1041,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2021 (Ox)",
+                    "name": "Year 2021",
                     "icon": "../GBFML/assets/webp/icon/year_2021_(ox).webp",
                     "childs": [
                         {
@@ -1065,7 +1065,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2020 (Rat)",
+                    "name": "Year 2020",
                     "icon": "../GBFML/assets/webp/icon/year_2020_(rat).webp",
                     "childs": [
                         {
@@ -1089,7 +1089,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2019 (Pig)",
+                    "name": "Year 2019",
                     "icon": "../GBFML/assets/webp/icon/year_2019_(pig).webp",
                     "childs": [
                         {
@@ -1113,7 +1113,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2018 (Dog)",
+                    "name": "Year 2018",
                     "icon": "../GBFML/assets/webp/icon/year_2018_(dog).webp",
                     "childs": [
                         {
@@ -1137,7 +1137,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2017 (Chicken)",
+                    "name": "Year 2017",
                     "icon": "../GBFML/assets/webp/icon/year_2017_(chicken).webp",
                     "childs": [
                         {
@@ -1161,7 +1161,7 @@
                     ]
                 },
                 {
-                    "name": "Year 2016 (Monkey)",
+                    "name": "Year 2016",
                     "icon": "../GBFML/assets/webp/icon/year_2016_(monkey).webp",
                     "childs": [
                         {
@@ -1465,91 +1465,91 @@
                     "text": "No particular order"
                 },
                 {
-                    "name": "Year 2027 (? ? ?)",
-                    "icon": "../GBFML/assets/webp/icon/year_2014.webp",
+                    "name": "Year 2027",
+                    "icon": "../GBFML/assets/webp/icon/year_2027.webp",
                     "target": "events",
                     "arg1": "27",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2026 (Horse)",
+                    "name": "Year 2026",
                     "icon": "../GBFML/assets/webp/icon/year_2026_(horse).webp",
                     "target": "events",
                     "arg1": "26",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2025 (Snake)",
+                    "name": "Year 2025",
                     "icon": "../GBFML/assets/webp/icon/year_2025_(snake).webp",
                     "target": "events",
                     "arg1": "25",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2024 (Dragon)",
+                    "name": "Year 2024",
                     "icon": "../GBFML/assets/webp/icon/year_2025_(snake).webp",
                     "target": "events",
                     "arg1": "24",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2023 (Rabbit)",
+                    "name": "Year 2023",
                     "icon": "../GBFML/assets/webp/icon/year_2023_(rabbit).webp",
                     "target": "events",
                     "arg1": "23",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2022 (Tiger)",
+                    "name": "Year 2022",
                     "icon": "../GBFML/assets/webp/icon/year_2022_(tiger).webp",
                     "target": "events",
                     "arg1": "22",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2021 (Ox)",
+                    "name": "Year 2021",
                     "icon": "../GBFML/assets/webp/icon/year_2021_(ox).webp",
                     "target": "events",
                     "arg1": "21",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2020 (Rat)",
+                    "name": "Year 2020",
                     "icon": "../GBFML/assets/webp/icon/year_2020_(rat).webp",
                     "target": "events",
                     "arg1": "20",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2019 (Pig)",
+                    "name": "Year 2019",
                     "icon": "../GBFML/assets/webp/icon/year_2019_(pig).webp",
                     "target": "events",
                     "arg1": "19",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2018 (Dog)",
+                    "name": "Year 2018",
                     "icon": "../GBFML/assets/webp/icon/year_2018_(dog).webp",
                     "target": "events",
                     "arg1": "18",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2017 (Chicken)",
+                    "name": "Year 2017",
                     "icon": "../GBFML/assets/webp/icon/year_2017_(chicken).webp",
                     "target": "events",
                     "arg1": "17",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2016 (Monkey)",
+                    "name": "Year 2016",
                     "icon": "../GBFML/assets/webp/icon/year_2016_(monkey).webp",
                     "target": "events",
                     "arg1": "16",
                     "reverse": 1
                 },
                 {
-                    "name": "Year 2015 (Sheep)",
+                    "name": "Year 2015",
                     "icon": "../GBFML/assets/webp/icon/year_2015_(sheep).webp",
                     "target": "events",
                     "arg1": "15",
