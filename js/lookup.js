@@ -1609,13 +1609,13 @@ function add_audio_assets(node, id, sounds)
 		"": GENERIC_AUDIO,
 		"_boss_v_": "Boss",
 		"_v_": "Audio lines",
+		"mypage": "My Page",
 		"birthday": "Happy Birthday",
 		"year": "Happy New Year",
 		"alentine": "Valentine",
 		"hite": "White Day",
 		"alloween": "Halloween",
 		"mas": "Christmas",
-		"mypage": "My Page",
 		"introduce": "Recruit",
 		"formation": "Add to Party",
 		"evolution": "Evolution",
@@ -1643,21 +1643,37 @@ function add_audio_assets(node, id, sounds)
 	for(let sound of sounds)
 	{
 		let found = false;
+		// exception for my page lines
+		if(sound.includes("_mypage"))
+		{
+			if(!("My Page" in sorted_sound))
+			{
+				sorted_sound["My Page"] = [];
+			}
+			sorted_sound["My Page"].push(sound);
+			found = true;
+		}
 		for(const [k, v] of Object.entries(checks))
 		{
-			if(k == "")
+			if(found || k == "" || k == "mypage")
+			{
 				continue;
+			}
 			if(sound.includes(k))
 			{
 				found = true;
 				if(!(v in sorted_sound))
+				{
 					sorted_sound[v] = [];
+				}
 				sorted_sound[v].push(sound);
 				break;
 			}
 		}
 		if(!found)
+		{
 			sorted_sound[GENERIC_AUDIO].push(sound);
+		}
 	}
 	// remove generic category if empty
 	if(sorted_sound[GENERIC_AUDIO].length == 0)
