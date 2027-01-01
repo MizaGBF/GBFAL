@@ -1642,7 +1642,6 @@ function add_audio_assets(node, id, sounds)
 	// sort sounds
 	for(let sound of sounds)
 	{
-		let found = false;
 		// exception for my page lines
 		if(sound.includes("_mypage"))
 		{
@@ -1651,11 +1650,12 @@ function add_audio_assets(node, id, sounds)
 				sorted_sound["My Page"] = [];
 			}
 			sorted_sound["My Page"].push(sound);
-			found = true;
+			continue;
 		}
+		let found = false;
 		for(const [k, v] of Object.entries(checks))
 		{
-			if(found || k == "" || k == "mypage")
+			if(found || k == "")
 			{
 				continue;
 			}
