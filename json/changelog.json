@@ -1,5 +1,5 @@
 {
-  "timestamp":1798748549676,
+  "timestamp":1798830867620,
   "new":{
     "2026-12-31":[
       [
@@ -740,7 +740,7 @@
       ]
     ]
   },
-  "stat":"20,916 indexed elements, for ~730K files",
+  "stat":"20,916 indexed elements, for ~730.7K files",
   "issues":[],
   "help":false
 }

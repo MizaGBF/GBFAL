@@ -36,7 +36,7 @@ def __new_print__(*args, **kwargs):
 builtins.print = __new_print__
 
 ### Constant variables
-VERSION = "4.5"
+VERSION = "4.6"
 CONCURRENT_TASKS = 100
 MAX_REQUEST = 90
 BASE_USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
@@ -3786,7 +3786,7 @@ class Updater():
         if len(filters) > 0:
             print(f"Note: {len(filters)} filter(s) in use. Not matching filenames will be ignored.")
         start = self.tasks.total
-        for index in ("characters", "skins", 'npcs'):
+        for index in ("characters", "skins", "npcs"):
             for element_id in self.data[index]:
                 self.tasks.add(self.update_sound_of, parameters=(element_id, index, filters))
         print(f"Updating sounds for {self.tasks.total - start} elements...")
@@ -3799,7 +3799,7 @@ class Updater():
             suffixes : list[str]
             A : int
             max_err : int
-            for mid, Z in (("_", 3), ("_introduce", 1), ("_mypage", 1), ("_formation", 2), ("_evolution", 2), ("_archive", 2), ("_zenith_up", 2), ("_zenith_lankup", 2), ("_kill", 2), ("_ready", 2), ("_damage", 2), ("_healed", 2), ("_dying", 2), ("_power_down", 2), ("_cutin", 1), ("_attack", 1), ("_attack", 2), ("_ability_them", 1), ("_ability_us", 1), ("_mortal", 1), ("_win", 1), ("_lose", 1), ("_hp_down", 2), ("_to_player", 1), ("d_boss_v_", 1)):
+            for mid, Z in (("_", 3), ("_introduce", 1), ("_formation", 2), ("_evolution", 2), ("_archive", 2), ("_zenith_up", 2), ("_zenith_lankup", 2), ("_kill", 2), ("_ready", 2), ("_damage", 2), ("_healed", 2), ("_dying", 2), ("_power_down", 2), ("_cutin", 1), ("_attack", 1), ("_attack", 2), ("_ability_them", 1), ("_ability_us", 1), ("_mortal", 1), ("_win", 1), ("_lose", 1), ("_hp_down", 2), ("_to_player", 1), ("d_boss_v_", 1)):
                 match mid: # opti
                     case "_":
                         suffixes = ["", "a", "b"]
@@ -3822,12 +3822,18 @@ class Updater():
             self.sound_base_strings.append(("_chain_start", [], None, None, None))
             for A in range(2, 5):
                 self.sound_base_strings.append((f"_chain{{}}_{A}", [], 1, 1, 1))
-            # seasonal A
-            for mid, Z in (("_birthday", 1), ("_Birthday", 1), ("_birthday_mypage", 1), ("_newyear_mypage", 1), ("_newyear", 1), ("_Newyear", 1), ("_valentine_mypage", 1), ("_valentine", 1), ("_Valentine", 1), ("_white_mypage", 1), ("_whiteday", 1), ("_Whiteday", 1), ("_WhiteDay", 1), ("_halloween_mypage", 1), ("_halloween", 1), ("_Halloween", 1), ("_christmas_mypage", 1), ("_christmas", 1), ("_Christmas", 1), ("_xmas", 1), ("_Xmas", 1)):
+            # seasonal
+            for mid, Z in (("_birthday", 1), ("_Birthday", 1), ("_newyear", 1), ("_Newyear", 1), ("_valentine", 1), ("_Valentine", 1), ("_whiteday", 1), ("_Whiteday", 1), ("_WhiteDay", 1), ("_halloween", 1), ("_Halloween", 1), ("_christmas", 1), ("_Christmas", 1), ("_xmas", 1), ("_Xmas", 1)):
                 self.sound_base_strings.append((mid + "{}", [], 1, Z, 5))
+            # seasonal scenes
             for suffix in ("white","newyear","valentine","christmas","halloween","birthday"):
                 for s in range(1, 6):
                     self.sound_base_strings.append((f"_s{s}_{suffix}{{}}", [], 1, 1, 5))
+            # my page
+            for mid in ("_mypage", "_halloween_mypage", "_birthday_mypage", "_newyear_mypage", "_valentine_mypage", "_white_mypage", "_christmas_mypage"):
+                self.sound_base_strings.append((mid + "{}", [], 1, 1, 3))
+                # gotta look with a leading 0 too
+                self.sound_base_strings.append((mid + "{}", [], 1, 2, 3))
         return self.sound_base_strings
 
     # Execution flow
