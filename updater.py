@@ -3824,7 +3824,12 @@ class Updater():
                 self.sound_base_strings.append((f"_chain{{}}_{A}", [], 1, 1, 1))
             # seasonal
             for mid, Z in (("_birthday", 1), ("_Birthday", 1), ("_newyear", 1), ("_Newyear", 1), ("_valentine", 1), ("_Valentine", 1), ("_whiteday", 1), ("_Whiteday", 1), ("_WhiteDay", 1), ("_halloween", 1), ("_Halloween", 1), ("_christmas", 1), ("_Christmas", 1), ("_xmas", 1), ("_Xmas", 1)):
-                self.sound_base_strings.append((mid + "{}", [], 1, Z, 5))
+                #self.sound_base_strings.append((mid + "{}", [], 1, Z, 5))
+                # 2014 exception
+                self.sound_base_strings.append((mid + "_2nd_{}", [], 1, Z, 5))
+                # 2014 & 2015 exception (what a mess)
+                self.sound_base_strings.append((mid + "{}a", [], 2, 1, 1))
+                self.sound_base_strings.append((mid + "{}b", [], 2, 1, 1))
             # seasonal scenes
             for suffix in ("white","newyear","valentine","christmas","halloween","birthday"):
                 for s in range(1, 6):

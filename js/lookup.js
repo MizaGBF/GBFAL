@@ -1639,11 +1639,31 @@ function add_audio_assets(node, id, sounds)
 		"player": "To Player",
 		"pair": "Banter"
 	};
+	// fix for 2014-2015 mess
+	const is_old_my_page = new Set([
+		"_birthday1", "_Birthday1",
+		"_newyear1", "_Newyear1",
+		"_valentine1", "_Valentine1",
+		"_whiteday1", "_Whiteday1", "_WhiteDay1",
+		"_halloween1", "_Halloween1",
+		"_christmas1", "_Christmas1",
+		"_xmas1", "_Xmas1",
+		"_birthday2", "_Birthday2",
+		"_newyear2", "_Newyear2",
+		"_valentine2", "_Valentine2",
+		"_whiteday2", "_Whiteday2", "_WhiteDay2",
+		"_halloween2", "_Halloween2",
+		"_christmas2", "_Christmas2",
+		"_xmas2", "_Xmas2",
+	]);
 	// sort sounds
 	for(let sound of sounds)
 	{
 		// exception for my page lines
-		if(sound.includes("_mypage"))
+		if(
+			sound.includes("_mypage")
+			|| is_old_my_page.has(sound)
+		)
 		{
 			if(!("My Page" in sorted_sound))
 			{
